@@ -1,5 +1,13 @@
-update_field shader_parameters_car_materials rubber DiffuseMaxRGBA X 0.95
+update_field shader_parameters_car_materials rubber DiffuseMaxRGBA X 0.9500001
+update_field shader_parameters_car_materials rubber DiffuseMaxRGBA Y 0.9750001
 update_field shader_parameters_car_materials rubber DiffuseMaxRGBA Z 1
-update_field shader_parameters_car_materials rubber DiffuseMinRGBA X 0.95
+update_field shader_parameters_car_materials rubber DiffuseMinRGBA X 0.9500001
+update_field shader_parameters_car_materials rubber DiffuseMinRGBA Y 0.9750001
 update_field shader_parameters_car_materials rubber DiffuseMinRGBA Z 1
-update_field shader_parameters_car_materials rubber VinylLuminanceMinScale 0.1
+update_field shader_parameters_car_materials rubber DiffuseMaxScale 0.50000006
+update_field shader_parameters_car_materials rubber DiffuseMinScale 0.50000006
+update_field shader_parameters_car_materials rubber SpecularMinRGB X 0.50000006
+update_field shader_parameters_car_materials rubber SpecularMinRGB Y 0.75000006
+update_field shader_parameters_car_materials rubber SpecularMinRGB Z 1
+update_field shader_parameters_car_materials rubber SpecularMaxScale 0.10000001
+update_field shader_parameters_car_materials rubber VinylLuminanceMinScale 0.10000001
