@@ -212,6 +212,7 @@ update_field shader_parameters_car_materials magmetsilver SpecularMinRGB Z 1
 update_field shader_parameters_car_materials magmetsilver SpecularPower 5
 update_field shader_parameters_car_materials magmetsilver SpecularVinylScale 1
 update_field shader_parameters_car_materials magmetsilver VinylLuminanceMaxScale 1
+<<<<<<< HEAD
 update_field shader_parameters_car_materials magmetsilver VinylLuminanceMinScale 1
 
 add_field shader_parameters_car_materials magmetgreen DiffuseClamp
@@ -418,3 +419,6 @@ update_field shader_parameters_car_materials magmetyellow SpecularPower 5
 update_field shader_parameters_car_materials magmetyellow SpecularVinylScale 1
 update_field shader_parameters_car_materials magmetyellow VinylLuminanceMaxScale 1
 update_field shader_parameters_car_materials magmetyellow VinylLuminanceMinScale 1
+=======
+update_field shader_parameters_car_materials magmetsilver VinylLuminanceMinScale 1
+>>>>>>> 71935a47092122660a655c3d2ee3dbed574b08ac
