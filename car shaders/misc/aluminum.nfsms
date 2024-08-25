@@ -1,13 +1,13 @@
-update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA X 0.9500001
-update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA Y 0.9500001
-update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA Z 0.9000001
+update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA X 0.95
+update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA Y 0.95
+update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA Z 0.9
 update_field shader_parameters_car_materials aluminum DiffuseMinScale 0.1
-update_field shader_parameters_car_materials aluminum DiffusePower 0.5000001
+update_field shader_parameters_car_materials aluminum DiffusePower 0.5
 update_field shader_parameters_car_materials aluminum DiffuseVinylScale 1
 update_field shader_parameters_car_materials aluminum DiffuseMaxRGBA Z 1
 update_field shader_parameters_car_materials aluminum DiffuseMinRGBA Z 1
-update_field shader_parameters_car_materials aluminum DiffuseMinRGBA Y 0.9000001
-update_field shader_parameters_car_materials aluminum DiffuseMinRGBA X 0.9000001
+update_field shader_parameters_car_materials aluminum DiffuseMinRGBA Y 0.9
+update_field shader_parameters_car_materials aluminum DiffuseMinRGBA X 0.9
 update_field shader_parameters_car_materials aluminum EnvmapClamp 0.4
 update_field shader_parameters_car_materials aluminum EnvmapMaxScale 0.15
 update_field shader_parameters_car_materials aluminum EnvmapMinScale 0.15

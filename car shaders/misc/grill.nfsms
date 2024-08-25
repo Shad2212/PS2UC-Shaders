@@ -1,0 +1,5 @@
+add_field shader_parameters_car_materials grill VinylLuminanceMaxScale
+add_field shader_parameters_car_materials grill VinylLuminanceMinScale
+update_field shader_parameters_car_materials grill SpecularVinylScale 1
+update_field shader_parameters_car_materials grill VinylLuminanceMaxScale 1
+update_field shader_parameters_car_materials grill VinylLuminanceMinScale 1

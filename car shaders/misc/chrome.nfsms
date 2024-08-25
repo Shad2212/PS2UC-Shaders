@@ -1,0 +1,8 @@
+update_field shader_parameters_car_materials chrome DiffusePower 3
+update_field shader_parameters_car_materials chrome EnvmapMaxRGB X 1
+update_field shader_parameters_car_materials chrome EnvmapMaxRGB Y 1
+update_field shader_parameters_car_materials chrome EnvmapMaxRGB Z 1
+update_field shader_parameters_car_materials chrome SpecularPower 7
+update_field shader_parameters_car_materials chrome SpecularMaxRGB X 1
+update_field shader_parameters_car_materials chrome SpecularMaxRGB Y 1
+update_field shader_parameters_car_materials chrome SpecularMaxRGB Z 1

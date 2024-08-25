@@ -1,6 +1,6 @@
 update_field shader_parameters_car_materials engine DiffuseMinScale 0.3
 update_field shader_parameters_car_materials engine EnvmapMinScale 0.1
-update_field shader_parameters_car_materials engine EnvmapPower 0.5000001
+update_field shader_parameters_car_materials engine EnvmapPower 0.5
 add_field shader_parameters_car_materials engine VinylLuminanceMaxScale
 add_field shader_parameters_car_materials engine VinylLuminanceMinScale
 add_field shader_parameters_car_materials engine SpecularFlakes

@@ -1,0 +1,4 @@
+update_field shader_parameters_car_materials defroster VinylLuminanceMinScale 0.1
+update_field shader_parameters_car_materials interior DiffuseMaxScale 0.7
+update_field shader_parameters_car_materials interior DiffuseMinScale 0.15
+update_field shader_parameters_car_materials interior SpecularMaxScale 0.1
