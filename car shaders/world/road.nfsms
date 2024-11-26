@@ -1,0 +1,38 @@
+update_field shader_parameters_car_materials road DiffuseMaxRGBA Z 0.56
+update_field shader_parameters_car_materials road DiffuseMaxRGBA Y 0.57
+update_field shader_parameters_car_materials road DiffuseMaxRGBA X 0.9
+update_field shader_parameters_car_materials road DiffuseMaxScale 1
+update_field shader_parameters_car_materials road DiffuseMaxRGBA W 1
+update_field shader_parameters_car_materials road DiffuseMinRGBA W 1
+update_field shader_parameters_car_materials road DiffuseMinRGBA X 0.9
+update_field shader_parameters_car_materials road DiffuseMinRGBA Y 0.57
+update_field shader_parameters_car_materials road DiffuseMinRGBA Z 0.56
+update_field shader_parameters_car_materials road DiffuseMinScale 1
+update_field shader_parameters_car_materials road DiffuseVinylScale 1
+update_field shader_parameters_car_materials road DiffusePower 1
+update_field shader_parameters_car_materials road EnvmapClamp 1
+update_field shader_parameters_car_materials road EnvmapMaxRGB X 1
+update_field shader_parameters_car_materials road EnvmapMaxRGB Y 1
+update_field shader_parameters_car_materials road EnvmapMaxRGB Z 1
+update_field shader_parameters_car_materials road EnvmapMaxScale 0.008
+update_field shader_parameters_car_materials road EnvmapMinRGB X 1
+update_field shader_parameters_car_materials road EnvmapMinRGB Y 1
+update_field shader_parameters_car_materials road EnvmapMinRGB Z 1
+update_field shader_parameters_car_materials road EnvmapMinScale 0.008
+update_field shader_parameters_car_materials road EnvmapPower 2
+update_field shader_parameters_car_materials road EnvmapVinylScale 0
+update_field shader_parameters_car_materials road MultiTextured 0
+update_field shader_parameters_car_materials road SpecularFlakes 0
+update_field shader_parameters_car_materials road SpecularMaxRGB X 1
+update_field shader_parameters_car_materials road SpecularMaxRGB Y 1
+update_field shader_parameters_car_materials road SpecularMaxRGB Z 1
+update_field shader_parameters_car_materials road SpecularMaxScale 1
+update_field shader_parameters_car_materials road SpecularMinRGB X 1
+update_field shader_parameters_car_materials road SpecularMinRGB Y 1
+update_field shader_parameters_car_materials road SpecularMinRGB Z 1
+update_field shader_parameters_car_materials road SpecularPower 1.523
+update_field shader_parameters_car_materials road SpecularVinylScale 0
+update_field shader_parameters_car_materials road VinylLuminanceMaxScale 1
+update_field shader_parameters_car_materials road VinylLuminanceMinScale 1
+delete_node shader_parameters_car_materials world_road01
+copy_node shader_parameters_car_materials road world world_road01
