@@ -11,3 +11,4 @@ update_field shader_parameters_car_materials brakelightglass EnvmapMaxScale 1.5
 update_field shader_parameters_car_materials brakelightglass EnvmapMinScale 3
 update_field shader_parameters_car_materials caliper VinylLuminanceMaxScale 1
 update_field shader_parameters_car_materials caliper VinylLuminanceMinScale 1
+update_field shader_parameters_car_materials maglip SpecularPower 1
