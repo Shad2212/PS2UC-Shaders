@@ -1,4 +1,7 @@
+game UC
+
 script misc\aluminum.nfsms
+script misc\brakelightglassred.nfsms
 script misc\carbonfiber.nfsms
 script misc\chrome.nfsms
 script misc\dullplastic.nfsms
@@ -10,15 +13,17 @@ script misc\headlightreflector.nfsms
 script misc\minorchanges.nfsms
 script misc\rubber.nfsms
 script misc\windshield.nfsms
-script misc\candy.nfsms
-script misc\gloss.nfsms
-script misc\matte.nfsms
-script misc\metallic.nfsms
+script world\road.nfsms
+
 script paints\candy.nfsms
+script paints\chrome.nfsms
 script paints\gloss.nfsms
+script paints\irid.nfsms
 script paints\matte.nfsms
 script paints\metallic.nfsms
+script paints\pearl.nfsms
+
 script wheels\magchrome.nfsms
+script wheels\magmatt.nfsms
 script wheels\magmet.nfsms
 script wheels\magsilver.nfsms
-script world\road.nfsms
